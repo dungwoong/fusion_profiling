@@ -1,0 +1,18 @@
+Mirage::DeviceMemoryManager: gpu_id(0) num_gpus(1)========== Search Configuration ==========
+  max num threadblock graph op: 9
+  max num kernel_graph op: 5
+  max num threadblock graphs: 1
+  max num threadblock graph inputs: 3
+  max num threadblock graph outputs: 2
+  search_thread: 16
+  imaps to explore:
+  imap combs to explore:
+  omaps to explore:
+  grid dims to explore:
+  block dims to explore:
+  fmaps to explore:
+  franges to explore:4 16 64 
+num_thread = 16
+[Search] States: 76262Killedndom tests: 2435, Valid mugraphs: 10, Time: 1139.497604
+
+it didn't have memory or something and froze my computer...

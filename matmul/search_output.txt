@@ -1,0 +1,28 @@
+Mirage::DeviceMemoryManager: gpu_id(0) num_gpus(1)========== Search Configuration ==========
+  max num threadblock graph op: 9
+  max num kernel_graph op: 5
+  max num threadblock graphs: 1
+  max num threadblock graph inputs: 3
+  max num threadblock graph outputs: 2
+  search_thread: 16
+  imaps to explore:
+  imap combs to explore:
+  omaps to explore:
+  grid dims to explore:
+  block dims to explore:
+  fmaps to explore:
+  franges to explore:4 16 64 
+num_thread = 16
+num_tasks = 0 tasks0401, Random tests: 2351, Valid mugraphs: 5, Time: 30.998621
+
+[Search] Second step finished. Time elapsed: 31.002198sec
+[Search] Total states explored: 430402
+[Search] Random tests performed: 2351
+[Serach] Valid kernel graphs explored: 5
+Finished search, discovering 5 mugraphs ...
+Transpiling 5 muGraphs ...
+muGraph 0: profiled performance (ms) = 1.5556263427734376
+muGraph 1: profiled performance (ms) = 1.545341552734375
+muGraph 2: profiled performance (ms) = 2.792692626953125
+muGraph 3: profiled performance (ms) = 1.723368408203125
+muGraph 4: profiled performance (ms) = 2.776502197265625

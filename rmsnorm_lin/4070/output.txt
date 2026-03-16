@@ -1,0 +1,57 @@
+Mirage::DeviceMemoryManager: gpu_id(0) num_gpus(1)========== Search Configuration ==========
+  max num threadblock graph op: 9
+  max num kernel_graph op: 5
+  max num threadblock graphs: 1
+  max num threadblock graph inputs: 3
+  max num threadblock graph outputs: 2
+  search_thread: 16
+  imaps to explore:
+  imap combs to explore:
+  omaps to explore:
+  grid dims to explore:
+  block dims to explore:
+  fmaps to explore:
+  franges to explore:4 16 64 
+num_thread = 16
+num_tasks = 0 tasks2101, Random tests: 1110, Valid mugraphs: 22, Time: 9.742483
+
+[Search] Second step finished. Time elapsed: 9.765552sec
+[Search] Total states explored: 162183
+[Search] Random tests performed: 1110
+[Serach] Valid kernel graphs explored: 22
+Finished search, discovering 22 mugraphs ...
+Transpiling 22 muGraphs ...
+Warning: planned smem_size(155776) exceeds MAX_SMEM_SIZE(98304)
+required shared memory size 155776 exceed max shared memory size of current gpu arch 101376
+Warning: planned smem_size(163968) exceeds MAX_SMEM_SIZE(98304)
+required shared memory size 163968 exceed max shared memory size of current gpu arch 101376
+Warning: planned smem_size(98432) exceeds MAX_SMEM_SIZE(98304)
+Warning: planned smem_size(98432) exceeds MAX_SMEM_SIZE(98304)
+Warning: planned smem_size(131232) exceeds MAX_SMEM_SIZE(98304)
+required shared memory size 131232 exceed max shared memory size of current gpu arch 101376
+Warning: planned smem_size(131200) exceeds MAX_SMEM_SIZE(98304)
+required shared memory size 131200 exceed max shared memory size of current gpu arch 101376
+Warning: planned smem_size(131200) exceeds MAX_SMEM_SIZE(98304)
+required shared memory size 131200 exceed max shared memory size of current gpu arch 101376
+muGraph 0: shared memory usage exceed limit
+muGraph 1: profiled performance (ms) = 0.015933440208435058
+muGraph 2: profiled performance (ms) = 0.12839907836914063
+muGraph 3: profiled performance (ms) = 0.02313523292541504
+muGraph 4: profiled performance (ms) = 0.015460351943969726
+muGraph 5: profiled performance (ms) = 0.013518848419189454
+muGraph 6: profiled performance (ms) = 0.022141824722290038
+muGraph 7: profiled performance (ms) = 0.03565558242797852
+muGraph 8: profiled performance (ms) = 0.012312576293945313
+muGraph 9: shared memory usage exceed limit
+muGraph 10: profiled performance (ms) = 0.01945088005065918
+muGraph 11: profiled performance (ms) = 0.14875750732421875
+muGraph 12: profiled performance (ms) = 0.01746329689025879
+muGraph 13: profiled performance (ms) = 0.010842975616455077
+muGraph 14: profiled performance (ms) = 0.042243038177490234
+muGraph 15: shared memory usage exceed limit
+muGraph 16: shared memory usage exceed limit
+muGraph 17: shared memory usage exceed limit
+muGraph 18: profiled performance (ms) = 0.021895263671875
+muGraph 19: profiled performance (ms) = 0.01931180763244629
+muGraph 20: profiled performance (ms) = 0.03783769607543945
+muGraph 21: profiled performance (ms) = 0.022351871490478514
